@@ -7,6 +7,7 @@ Beta | Candidata a Stable; casi lista, puede tener fallos. | Magenta
 Preview | Avance de características; feedback temprano. | Cian
 Experimental | Funciones en fase de prueba, riesgo alto. | Amarillo
 Nightly | Compilación automática diaria; sin testeo. | Azul
+Legacy | Versión estable antigua (LTS) mantenida para hardware o flujos de trabajo que no pueden actualizarse. | Amarillo
 Deprecated | Versión retirada/descatalogada. No se muestra. | (oculta)
 
 
