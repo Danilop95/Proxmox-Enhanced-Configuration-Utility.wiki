@@ -8,7 +8,9 @@ Preview | Avance de características; feedback temprano. | Cian
 Experimental | Funciones en fase de prueba, riesgo alto. | Amarillo
 Nightly | Compilación automática diaria; sin testeo. | Azul
 Legacy | Versión estable antigua (LTS) mantenida para hardware o flujos de trabajo que no pueden actualizarse. | Amarillo
-Deprecated | Versión retirada/descatalogada. No se muestra. | (oculta)
+
+Las releases cuyo cuerpo contenga “Deprecated / Obsolete / Retired” se ignoran y no aparecen en el menú, pero no se trata de un nuevo canal.
+
 
 
 <blockquote>
